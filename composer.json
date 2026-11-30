@@ -5,7 +5,7 @@
 	"license": "GPL-2.0-or-later",
 	"require": {
 		"php": ">=7.4",
-		"automattic/jetpack-schema": "^0.3.1"
+		"automattic/jetpack-schema": "^0.3.2-alpha"
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",
@@ -39,11 +39,6 @@
 		"textdomain": "jetpack-wp-js-data-sync",
 		"version-constants": {
 			"::PACKAGE_VERSION": "src/class-data-sync.php"
-		}
-	},
-	"config": {
-		"allow-plugins": {
-			"roots/wordpress-core-installer": true
 		}
 	}
 }
