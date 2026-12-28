@@ -8,7 +8,7 @@
 		"automattic/jetpack-schema": "^0.3.3-alpha"
 	},
 	"require-dev": {
-		"automattic/phpunit-select-config": "^1.0.13-alpha",
+		"automattic/phpunit-select-config": "^1.0.13",
 		"yoast/phpunit-polyfills": "^4.0.0"
 	},
 	"suggest": {
